@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>
+    Update events
+  </title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+  <title>Login System in Node.js Express</title>
+
+  <style>
+    .ali {
+      text-align: center;
+      align-items: center;
+    }
+
+    .ali1 {
+      display: block;
+      margin: auto;
+
+    }
+
+    .new1 {
+      border-top: 7px solid black;
+    }
+
+    .blu {
+      color: rgb(11, 11, 125);
+    }
+    
+    .wid
+    {
+      width: 50%;
+      text-align : center;
+      margin: auto;
+      display:block;
+    }
+
+    .log {
+      background-color: rgb(3, 3, 99);
+      color: orange;
+      font-size: 25px;
+    }
+
+    .ora {
+      color: orange;
+    }
+
+    .headi {
+      text-align: center;
+      font-family: 'Times New Roman', Times, serif;
+      font-size: 35px;
+      text-decoration: double;
+      color: rgb(11, 11, 125);
+    }
+
+    .but {
+      color: orange;
+    }
+  </style>
+
+  <div class="container pt-0 ali">
+
+    <h1 class="blu"> DEPARTMENT OF INFORMATION SCIENCE AND TECHNOLOGY </h1>
+    <h3 class="ora"> ANNA UNIVERSITY </h3>
+    <br>
+  </div>
+
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-sm bg-dark justify-content-center">
+    <ul class="navbar-nav">
+      <li class="nav-item">
+        <a class="nav-link link-light" href="/event">Events</a>
+      </li>
+      <% c=ss1.who
+                    var ca="";
+                    
+                    ca=ca.concat('a');
+                    if(c=='a') { %>
+                        <li class="nav-item">
+                        <a href="/adminindex" class="nav-link link-light">Home</a></li>
+                        <% } else if(c=='r') { %>
+                            <li class="nav-item">
+                            <a href="/researchscholarindex" class="nav-link link-light">Home</a></li>
+                   <%}else{ %>
+                    <li class="nav-item">
+                        <a href="/" class="nav-link link-light">Home</a></li><% }   %>  
+      <li class="nav-item">
+        <a class="nav-link link-light" href="/uploading">Add Achievements</a>
+      </li>
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle link-light" href="#" role="button" data-bs-toggle="dropdown">Discussion
+          Forum</a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="/allq">View</a></li>
+          <li><a class="dropdown-item btn btn-primary" href="/postq">Ask Question</a></li>
+          <li><a class="dropdown-item" href="/ansq">Answer Question</a></li>
+          <li><a class="dropdown-item" href="/unansq">View My Unanswered Question</a></li>
+
+        </ul>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link link-light" href="/enterin">View Intern</a>
+    </li>   
+    <li class="nav-item">
+        <a class="nav-link link-light" href="/enterpla">View Placements</a>
+    </li> 
+      <li class="nav-item">
+        <a class="nav-link link-light" href="/logout">Log Out</a>
+      </li>
+    </ul>
+  </nav>
+
+  <div class="container mt-4">
+    <% if(ss1.email) %>
+
+
+      <% if(data.length){ for(var i=0; i< data.length; i++) {%>
+        <form method="post" action="/join">
+          <div class="mb-3">
+
+            <input type="hidden" name="sno" class="form-control" value="<%= data[i].sno%>" />
+            <p class="headi">
+              <%= data[i].name%> 
+            </p>
+            <p class="headi">created by:
+            <%= data[i].createdby%></p> 
+            <input type="hidden" name="createdby" class="form-control" value="<%= data[i].createdby%>" />
+            <div class="wid">            </div>
+            <input type="hidden" name="joinedby" class="form-control" value="<%= ss1.email%>" />
+            <input type="hidden" name="name" class="form-control" value="<%= data[i].name%>" />
+            <input type="hidden" name="no" class="form-control" value="<%= data[i].no%>" />
+
+
+          </div>
+          <div class="mb-3">
+            <input type="submit" class="btn btn-primary ali1" value="Join" />
+          </div>
+        <hr class="new1">
+          <br>
+        </form>
+        <% } }else{ %>
+          <p>No data ever existed.</p>
+          <% } %>
+  </div>
+</body>
+
+</html>

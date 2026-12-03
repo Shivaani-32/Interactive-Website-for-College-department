@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <!-- Required meta tags -->
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <!-- Bootstrap CSS -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+        <title>Login System in Node.js Express</title>
+    
+    
+        <style>
+            .ali {
+                text-align: center;
+            }
+    
+            .blu {
+                color: rgb(11, 11, 125);
+            }
+    
+            .log {
+                background-color: rgb(3, 3, 99);
+                color: orange;
+                font-size: 25px;
+            }
+    
+            .ora {
+                color: orange;
+            }
+    
+            .headi {
+                text-align: center;
+                font-family: 'Times New Roman', Times, serif;
+                font-size: 45px;
+                text-decoration: double;
+                color: rgb(11, 11, 125);
+            }
+    
+            .but {
+                color: orange;
+            }
+        </style>
+    
+        <div class="container pt-0 ali">
+    
+            <h1 class="blu"> DEPARTMENT OF INFORMATION SCIENCE AND TECHNOLOGY </h1>
+            <h3 class="ora"> ANNA UNIVERSITY </h3>
+            <br>
+        </div>
+    </head>
+    <body>
+        <nav class="navbar navbar-expand-sm bg-dark justify-content-center">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link link-light" href="/event">Events</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle link-light" href="#" role="button" data-bs-toggle="dropdown">Discussion Forum</a>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item btn btn-primary" href="/postq">Ask Question</a></li>
+                    <li><a class="dropdown-item" href="/ansq">Answer Question</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle link-light" href="#" role="button" data-bs-toggle="dropdown">Research Papers</a>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item btn btn-primary" href="/uploading">Upload</a></li>
+                    <li><a class="dropdown-item" href="/vrp">View</a></li>
+                </ul>
+            </li>
+            <% c=ss1.who
+                    var ca="";
+                    
+                    ca=ca.concat('a');
+                    if(c=='a') { %>
+                        <li class="nav-item">
+                        <a href="/adminindex" class="nav-link link-light">Home</a></li>
+                        <% } else if(c=='r') { %>
+                            <li class="nav-item">
+                            <a href="/researchscholarindex" class="nav-link link-light">Home</a></li>
+                   <%}else{ %>
+                    <li class="nav-item">
+                        <a href="/" class="nav-link link-light">Home</a></li><% }   %>  
+            <li class="nav-item">
+                <a class="nav-link link-light" href="/enterin">View Intern</a>
+            </li>   
+
+            <li class="nav-item">
+                <a class="nav-link link-light" href="/enterpla">View Placements</a>
+            </li> 
+              <li class="nav-item">
+                <a class="nav-link link-light" href="/logout">Log Out</a>
+              </li>
+            </ul>
+          </nav>
+          <p class="headi"><u>Gallery</u></p>  
+        <div class="container">
+            <% if(ss1.email) { %>
+               <% } %>
+            
+              <% if(data.length){ for(var i = 0; i< data.length; i++) {%>
+                
+              
+               
+                
+                  <img src="<%= data[i].pathh %>" width="300" height="300" alt=""/ >
+                 
+              
+                
+                
+        
+              </tr>
+              <% } }else{ %>
+              <tr>
+                <td>No data ever existed.</td>
+              </tr>
+              <% } %>
+            </tbody>
+          </table>
+       
+    </body>
+</html>
